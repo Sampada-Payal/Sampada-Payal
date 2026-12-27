@@ -1,5 +1,5 @@
 Hi there 👋,
-I am @Sampada-Payal
+I am @sampada
 
 ![dolly](https://github.com/Sampada-Payal/Sampada-Payal/assets/140916008/c65792b8-a601-4f33-a8a6-54645c73120d)
 
